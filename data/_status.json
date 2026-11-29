@@ -1,12 +1,12 @@
 {
-  "last_run_utc": "2026-11-28T17:17:59Z",
+  "last_run_utc": "2026-11-29T17:22:06Z",
   "season": 2026,
   "stages": {
     "batting": "ok (664 rows)",
     "expected": "ok (246 rows)",
     "quality": "ok (246 rows)",
     "scored": "ok (246 rows)",
-    "rosters": "ok (1163 rows)",
+    "rosters": "ok (1167 rows)",
     "salaries": "ok (0 rows)",
     "free_agents": "ok (430 rows)",
     "aaa": "ok (124 rows)"
